@@ -1,0 +1,168 @@
+{
+  "versao": 1,
+  "atualizado_em": "2026-12-22T18:43:00-03:00",
+  "origem": "Azure DevOps (4TAX-OUTBOUND, Arquitetura)",
+  "nao_atualizados": [],
+  "features_descartadas": [],
+  "estados_sem_grupo": [],
+  "impedidos_desde": {},
+  "abas": {
+    "Sprint": [
+      ["Campo", "Valor", "Observação"],
+      ["Nome da Sprint", "Arq VOUT 26.12.2", ""],
+      ["Link Azure DevOps", "https://dev.azure.com/4TAX-OUTBOUND/4TAX-OUTBOUND/_sprints/taskboard/Arquitetura%20-%20Outbound%20Cloud%20Product/4TAX-OUTBOUND/Arquitetura/Arq%20VOUT%2026.12.2", ""],
+      ["Data Início", "2026-12-16", ""],
+      ["Data Fim", "2026-12-31", ""],
+      ["Dia Atual", 5, ""],
+      ["Total de Dias", 11, ""],
+      ["Impedimentos (qtd.)", 0, ""],
+      ["A Fazer (qtd.)", 10, ""],
+      ["Em Andamento (qtd.)", 2, ""],
+      ["Concluído (qtd.)", 0, ""],
+      ["Horas Trabalhadas", 0, ""],
+      ["Horas Planejadas", 16, ""],
+      ["% Tempo Decorrido", "45,5%", ""],
+      ["Total de Itens", 12, ""],
+      ["% A Fazer", "83,3%", ""],
+      ["% Em Andamento", "16,7%", ""],
+      ["% Concluído", "0,0%", ""],
+      ["% Horas Utilizadas", "0,0%", ""]
+    ],
+    "Impedimentos": [
+      ["Nome do Impedimento", "Item / Contexto Relacionado", "Dias Bloqueado"]
+    ],
+    "Burndown": [
+      ["Dia", "Esforço Ideal (horas)", "Esforço Real (horas)", "Desvio (Real - Ideal)"],
+      ["D1", 16, "", ""],
+      ["D2", 14.4, 16, 1.6],
+      ["D3", 12.8, 16, 3.2],
+      ["D4", 11.2, 16, 4.8],
+      ["D5", 9.6, 26, 16.4],
+      ["D6", 8.0, "", ""],
+      ["D7", 6.4, "", ""],
+      ["D8", 4.8, "", ""],
+      ["D9", 3.2, "", ""],
+      ["D10", 1.6, "", ""],
+      ["D11", 0.0, "", ""]
+    ],
+    "Velocity": [
+      ["Sprint", "Planejado", "Concluído", "Concluído c/ Atraso", "Incompleto", "Total Entregue", "% Entrega"],
+      ["Arq VOUT 26.12.1", 40, 2, 0, 2, 4, "10%"],
+      ["Arq VOUT 26.12.2", 16, 0, 0, 4, 4, "25%"]
+    ],
+    "CycleTime": [
+      ["Sprint", "Cycle Time (dias)"]
+    ],
+    "LeadTime": [
+      ["Sprint", "Lead Time (dias)"]
+    ],
+    "Outros Indicadores": [
+      ["Campo", "Valor"],
+      ["Impedimentos Fora da Sprint", 4],
+      ["Bugs", 0],
+      ["Em Refinamento", 17],
+      ["Aguardando Homologação", 8],
+      ["Aguardando Deploy PRD", 0]
+    ],
+    "Indicadores de Produto": [
+      ["Indicador", "Valor Atual", "Meta", "Unidade"],
+      ["Percentual de Completude de Features", "", 100, "%"],
+      ["Features Entregues no Trimestre", "", "", "itens"]
+    ],
+    "Features": [
+      ["ID", "Título", "Status", "Progresso", "Link"],
+      [18, "NFSe Locação", "New", "", "https://dev.azure.com/4TAX-OUTBOUND/4TAX-OUTBOUND/_workitems/edit/18/?view=edit"],
+      [19, "Análise Notas Técnicas", "New", "", "https://dev.azure.com/4TAX-OUTBOUND/4TAX-OUTBOUND/_workitems/edit/19/?view=edit"],
+      [23, "Análise Notas Técnicas", "New", "", "https://dev.azure.com/4TAX-OUTBOUND/4TAX-OUTBOUND/_workitems/edit/23/?view=edit"],
+      [132, "EPEC", "In Progress", "", "https://dev.azure.com/4TAX-OUTBOUND/4TAX-OUTBOUND/_workitems/edit/132/?view=edit"],
+      [134, "Novas Funcionalidades", "New", "", "https://dev.azure.com/4TAX-OUTBOUND/4TAX-OUTBOUND/_workitems/edit/134/?view=edit"],
+      [138, "Implementar o produto no SAP Public", "New", "", "https://dev.azure.com/4TAX-OUTBOUND/4TAX-OUTBOUND/_workitems/edit/138/?view=edit"],
+      [416, "Implementação da emissão da NF-e ABI (Modelo 77)", "New", "", "https://dev.azure.com/4TAX-OUTBOUND/4TAX-OUTBOUND/_workitems/edit/416/?view=edit"],
+      [443, "Envio de e-mail SOST", "New", "", "https://dev.azure.com/4TAX-OUTBOUND/4TAX-OUTBOUND/_workitems/edit/443/?view=edit"],
+      [446, "Nota em processo", "New", "", "https://dev.azure.com/4TAX-OUTBOUND/4TAX-OUTBOUND/_workitems/edit/446/?view=edit"],
+      [449, "NFSe Substituição", "New", "", "https://dev.azure.com/4TAX-OUTBOUND/4TAX-OUTBOUND/_workitems/edit/449/?view=edit"],
+      [451, "Monitor de Configuração de filiais - Pós REFRESH QAS SAP", "New", "", "https://dev.azure.com/4TAX-OUTBOUND/4TAX-OUTBOUND/_workitems/edit/451/?view=edit"],
+      [454, "Reprocessamento automático dos documentos", "In Progress", "", "https://dev.azure.com/4TAX-OUTBOUND/4TAX-OUTBOUND/_workitems/edit/454/?view=edit"],
+      [456, "ABAP Criar um programa que executa a função em brackground - Documentos engrenagem", "In Progress", "", "https://dev.azure.com/4TAX-OUTBOUND/4TAX-OUTBOUND/_workitems/edit/456/?view=edit"],
+      [913, "Regras de layouts NFSe", "New", "", "https://dev.azure.com/4TAX-OUTBOUND/4TAX-OUTBOUND/_workitems/edit/913/?view=edit"]
+    ],
+    "Itens": [
+      ["ID", "Título", "Tipo", "Estado", "Responsável", "Equipe", "Sprint", "ID Pai", "Estimativa Original (h)", "Trabalho Concluído (h)", "Trabalho Restante (h)", "Atividade", "Data Criação", "Data Início", "Data Conclusão", "Data Entrada na Sprint", "Última Atualização", "Link"],
+      [1170, "[NFCe Service] Migração Emissão", "Demand", "Aguardando Testes", "Milena Ciribele", "OUTBOUND\\Arquitetura", "Arq VOUT 26.12.2", "", "", "", "", "", "2026-08-14 14:37", "2026-12-16 13:47", "", "2026-12-16", "2026-12-22 09:15", ""],
+      [1487, "[CTe] Nota Técnica 2026.002 RTC v1.00", "Demand", "Aguardando Testes", "Milena Ciribele", "OUTBOUND\\Arquitetura", "Arq VOUT 26.12.2", "", "", "", "", "", "2026-08-24 18:56", "2026-12-16 13:49", "", "2026-12-16", "2026-12-22 09:18", ""],
+      [2414, "teste funcional", "Task Funcional", "Em andamento", "Caio Gonçalves", "OUTBOUND\\Arquitetura", "Arq VOUT 26.12.2", 1170, 2, "", 2, "", "2026-09-28 22:01", "2026-12-17 16:28", "", "2026-12-08", "2026-12-17 16:29", ""],
+      [2638, "[NFe/NFCe] Monitor de configuração - Administração de regras tributárias – Reforma Tributária", "Demand", "Aguardando Testes", "Milena Ciribele", "OUTBOUND\\Arquitetura", "Arq VOUT 26.12.2", "", "", "", "", "", "2026-10-05 16:12", "2026-10-05 16:12", "", "2026-12-08", "2026-12-22 09:20", ""],
+      [2709, "[NFe/NFCe] NT 2026.008 v1.00 RTC – Valor Líquido do Produto", "Demand", "Aguardando Testes", "Milena Ciribele", "OUTBOUND\\Arquitetura", "Arq VOUT 26.12.2", "", "", "", "", "", "2026-10-07 17:34", "2026-12-16 13:49", "", "2026-12-16", "2026-12-22 09:20", ""],
+      [3304, "Teste Funcional NFe", "Task Funcional", "To Do", "Alécio Silva", "OUTBOUND\\Arquitetura", "Arq VOUT 26.12.2", 2638, 2, "", 2, "", "2026-11-03 18:05", "", "", "2026-12-08", "2026-12-16 13:30", ""],
+      [3305, "Teste Funcional NFCe", "Task Funcional", "To Do", "Alécio Silva", "OUTBOUND\\Arquitetura", "Arq VOUT 26.12.2", 2638, 2, "", 2, "", "2026-11-03 18:05", "", "", "2026-12-08", "2026-12-16 13:30", ""],
+      [3306, "Teste Funcional CTe", "Task Funcional", "To Do", "Alécio Silva", "OUTBOUND\\Arquitetura", "Arq VOUT 26.12.2", 2638, 2, "", 2, "", "2026-11-03 18:06", "", "", "2026-12-08", "2026-12-16 13:30", ""],
+      [3330, "Teste Funcional", "Task Funcional", "To Do", "Rodrigo Zaneti", "OUTBOUND\\Arquitetura", "Arq VOUT 26.12.2", 1487, 2, "", 2, "", "2026-11-04 17:07", "", "", "2026-12-08", "2026-12-16 13:46", ""],
+      [3412, "Teste Funcional", "Task Funcional", "Em andamento", "Rodrigo Zaneti", "OUTBOUND\\Arquitetura", "Arq VOUT 26.12.2", 2709, 2, "", 2, "", "2026-11-09 13:31", "2026-12-17 16:06", "", "2026-12-08", "2026-12-17 16:06", ""],
+      [3664, "[CTe/CTeOs] NT 2026.004 RTC - Valor Líquido do CT-e, CT-e OS", "Demand", "Aguardando Desenvolvimento", "Milena Ciribele", "OUTBOUND\\Arquitetura", "Arq VOUT 26.12.2", "", "", "", "", "", "2026-11-16 16:42", "2026-11-16 17:29", "", "2026-12-16", "2026-12-22 10:21", ""],
+      [3665, "Especificação Funcional", "Task Funcional", "To Do", "Alécio Silva", "OUTBOUND\\Arquitetura", "Arq VOUT 26.12.2", 3664, 2, "", 2, "", "2026-11-16 17:30", "", "", "2026-12-08", "2026-12-16 13:46", ""],
+      [3666, "Teste Funcional", "Task Funcional", "To Do", "Rodrigo Zaneti", "OUTBOUND\\Arquitetura", "Arq VOUT 26.12.2", 3664, 2, "", 2, "", "2026-11-16 17:30", "", "", "2026-12-08", "2026-12-16 13:46", ""],
+      [4440, "[cliente] Ponta Porã/MS adequar para layout nacional", "Demand", "Concluída", "Milena Ciribele", "OUTBOUND\\Arquitetura", "Arq VOUT 26.12.2", "", "", "", "", "", "2026-12-17 11:44", "2026-12-17 11:45", "2026-12-22 11:15", "2026-12-17", "2026-12-22 11:15", ""],
+      [4486, "Teste funcional", "Task Funcional", "To Do", "Alécio Silva", "OUTBOUND\\Arquitetura", "Arq VOUT 26.12.2", "", 2, "", 2, "", "2026-12-21 11:52", "", "", "2026-12-22", "2026-12-21 11:52", ""],
+      [4499, "Teste Funcional", "Task Funcional", "To Do", "Rodrigo Zaneti", "OUTBOUND\\Arquitetura", "Arq VOUT 26.12.2", "", 2, "", 2, "", "2026-12-22 09:22", "", "", "2026-12-22", "2026-12-22 09:22", ""],
+      [4500, "Teste Funcional", "Task Funcional", "To Do", "Rodrigo Zaneti", "OUTBOUND\\Arquitetura", "Arq VOUT 26.12.2", "", 2, "", 2, "", "2026-12-22 09:24", "", "", "2026-12-22", "2026-12-22 09:24", ""],
+      [4501, "Teste Funcional", "Task Funcional", "To Do", "Alécio Silva", "OUTBOUND\\Arquitetura", "Arq VOUT 26.12.2", "", 4, "", 4, "", "2026-12-22 09:55", "", "", "2026-12-22", "2026-12-22 09:55", ""]
+    ],
+    "Dependencias": [
+      ["ID A", "Relação", "ID B"]
+    ],
+    "Snapshots": [
+      ["Data", "Sprint", "Estimado (h)", "Concluído (h)", "Restante (h)", "Itens no Escopo", "Itens Concluídos"],
+      ["2026-12-08", "Arq VOUT 26.12.1", 40, 2, 38, 2, 0],
+      ["2026-12-09", "Arq VOUT 26.12.1", 40, 2, 38, 2, 0],
+      ["2026-12-10", "Arq VOUT 26.12.1", 40, 2, 38, 2, 0],
+      ["2026-12-11", "Arq VOUT 26.12.1", 40, 2, 38, 2, 0],
+      ["2026-12-14", "Arq VOUT 26.12.1", 40, 2, 38, 2, 0],
+      ["2026-12-15", "Arq VOUT 26.12.1", 40, 2, 38, 2, 0],
+      ["2026-12-17", "Arq VOUT 26.12.2", 16, 0, 16, 6, 0],
+      ["2026-12-18", "Arq VOUT 26.12.2", 16, 0, 16, 6, 0],
+      ["2026-12-21", "Arq VOUT 26.12.2", 16, 0, 16, 6, 0],
+      ["2026-12-22", "Arq VOUT 26.12.2", 26, 0, 26, 6, 1]
+    ],
+    "Config": [
+      ["Parâmetro", "Valor", "Observação"],
+      ["Data de referência", "", "Data usada nos cálculos (vazio = hoje). Útil para fechar a Review de uma sprint passada."],
+      ["Data início da sprint", "2026-12-16", "AAAA-MM-DD (se vazio, usa a aba Sprint)"],
+      ["Data fim da sprint", "2026-12-31", "AAAA-MM-DD (se vazio, usa a aba Sprint)"],
+      ["Estados concluídos", "done, closed, concluido, concluida, fechado, finalizado", "Separe por vírgula. Estados que significam \"pronto\"."],
+      ["Estados em andamento", "active, in progress, em andamento, em testes técnicos, revisão técnica, doing, em desenvolvimento, em teste, resolved, desenvolvimento, revisão/teste, aguardando testes, aguardando validação hom, aguardando aprovação prd, aprovado para produção", "Separe por vírgula."],
+      ["Estados não iniciados", "new, to do, todo, a fazer, approved, committed, proposed, aberto, pronta para sprint, backlog, aguardando desenvolvimento", "Separe por vírgula."],
+      ["Tipos no fluxo", "user story, product backlog item, pbi, historia, demand", "Tipos considerados em Lead/Cycle Time e Throughput."],
+      ["Lead Time início", "criação", "\"criação\" (padrão) ou \"entrada na sprint\""],
+      ["Limite esforço excedido (%)", 10, "R3: alerta quando realizado > estimado × (1 + limite)"],
+      ["Dias sem atualização", 3, "R6: dias úteis sem atualização em tarefa em andamento"],
+      ["Dias em andamento máximo", 5, "R5: dias úteis em andamento"],
+      ["Restante vs capacidade (%)", 100, "R4: alerta quando restante > este % da capacidade"],
+      ["Horas por dia por pessoa", 6, "Capacidade diária produtiva"],
+      ["Tolerância de entrada na sprint (dias)", 1, "R9: dias úteis após o início da sprint antes de contar como escopo adicionado"],
+      ["Concentração mínima (%)", 50, "R8"],
+      ["Concentração mínima (qtd)", 3, "R8: mínimo de relações pendentes"],
+      ["Amostra mínima", 5, "Abaixo disso, métricas de fluxo avisam amostra pequena"],
+      ["Ritmo mínimo (%)", 80, "R10: ritmo observado vs necessário"],
+      ["Feriados", "2026-11-20;2026-12-25;2027-01-01", "Datas AAAA-MM-DD separadas por ; (excluídas dos dias úteis)"],
+      ["URL base Work Item", "", "Ex.: https://dev.azure.com/ORG/PROJETO/_workitems/edit (vazio = derivada do link da sprint)"],
+      ["Severidade R1", "Alto", "Crítico, Alto, Médio, Baixo ou Informativo"],
+      ["Severidade R2", "Médio", "Crítico, Alto, Médio, Baixo ou Informativo"],
+      ["Severidade R3", "Médio", "Crítico, Alto, Médio, Baixo ou Informativo"],
+      ["Severidade R4", "Alto", "Crítico, Alto, Médio, Baixo ou Informativo"],
+      ["Severidade R5", "Médio", "Crítico, Alto, Médio, Baixo ou Informativo"],
+      ["Severidade R6", "Baixo", "Crítico, Alto, Médio, Baixo ou Informativo"],
+      ["Severidade R7", "Baixo", "Crítico, Alto, Médio, Baixo ou Informativo"],
+      ["Severidade R8", "Médio", "Crítico, Alto, Médio, Baixo ou Informativo"],
+      ["Severidade R9", "Médio", "Crítico, Alto, Médio, Baixo ou Informativo"],
+      ["Severidade R10", "Informativo", "Crítico, Alto, Médio, Baixo ou Informativo"]
+    ],
+    "Capacidade": [
+      ["Pessoa", "Dedicação (%)", "Dias de Ausência"],
+      ["Alécio Silva", 33.33, 0],
+      ["Rodrigo Zaneti", 33.33, 0]
+    ],
+    "Alertas_Status": [
+      ["Chave", "Status", "Observação", "Responsável", "Data"]
+    ]
+  }
+}

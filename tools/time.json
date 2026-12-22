@@ -1,0 +1,23 @@
+{
+  "nome": "Arquitetura",
+  "time_ado": "Arquitetura - Outbound Cloud Product",
+  "time_id": "eab47438-2185-4efb-8d70-c81dded51ca9",
+  "tipos_trabalho": [
+    "Task",
+    "Task Funcional",
+    "Bug",
+    "Bug API",
+    "Bug ABAP"
+  ],
+  "tipos_demanda": [
+    "Demand"
+  ],
+  "query_itens": "6a7ed29d-6dc4-4e64-9149-8a5e27bbed9a",
+  "queries": {
+    "Impedimentos Fora da Sprint": "bbf87da6-0438-46e4-b81c-24db31de21e1",
+    "Bugs": "c77dae6a-adf0-4eb7-8528-5d4010f219c0",
+    "Em Refinamento": "9ea5845d-b6dc-4899-8a14-11463604f41d",
+    "Aguardando Homologação": "71cbb8fd-b1d5-4310-aa5a-cf13c94f6b29",
+    "Aguardando Deploy PRD": "3f579385-4aad-4395-a7cc-8d3692f19fcb"
+  }
+}
