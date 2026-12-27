@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-25T14:58:36-03:00",
+  "atualizado_em": "2026-12-27T10:09:17-03:00",
   "origem": "Azure DevOps (4TAX-OUTBOUND, Arquitetura)",
   "nao_atualizados": [],
   "features_descartadas": [],
@@ -64,26 +64,27 @@
       ["Aguardando Deploy PRD", 0]
     ],
     "Indicadores de Produto": [
-      ["Indicador", "Valor Atual", "Meta", "Unidade"],
-      ["Percentual de Completude de Features", "", 100, "%"],
-      ["Features Entregues no Trimestre", "", "", "itens"]
+      ["Indicador", "Valor Atual", "Meta", "Unidade", "Detalhe"],
+      ["Total de Features", 14, "", "", "0 concluídas, 14 em aberto"],
+      ["Percentual de Completude de Features", 0.0, 100, "%", "0 de 14 Features concluídas. Cards encerrados: 16 de 20"],
+      ["Features Entregues no Trimestre", "", "", "itens", ""]
     ],
     "Features": [
-      ["ID", "Título", "Status", "Progresso", "Link"],
-      [18, "NFSe Locação", "New", "", "https://dev.azure.com/4TAX-OUTBOUND/4TAX-OUTBOUND/_workitems/edit/18/?view=edit"],
-      [19, "Análise Notas Técnicas", "New", "", "https://dev.azure.com/4TAX-OUTBOUND/4TAX-OUTBOUND/_workitems/edit/19/?view=edit"],
-      [23, "Análise Notas Técnicas", "New", "", "https://dev.azure.com/4TAX-OUTBOUND/4TAX-OUTBOUND/_workitems/edit/23/?view=edit"],
-      [132, "EPEC", "In Progress", "", "https://dev.azure.com/4TAX-OUTBOUND/4TAX-OUTBOUND/_workitems/edit/132/?view=edit"],
-      [134, "Novas Funcionalidades", "New", "", "https://dev.azure.com/4TAX-OUTBOUND/4TAX-OUTBOUND/_workitems/edit/134/?view=edit"],
-      [138, "Implementar o produto no SAP Public", "New", "", "https://dev.azure.com/4TAX-OUTBOUND/4TAX-OUTBOUND/_workitems/edit/138/?view=edit"],
-      [416, "Implementação da emissão da NF-e ABI (Modelo 77)", "New", "", "https://dev.azure.com/4TAX-OUTBOUND/4TAX-OUTBOUND/_workitems/edit/416/?view=edit"],
-      [443, "Envio de e-mail SOST", "New", "", "https://dev.azure.com/4TAX-OUTBOUND/4TAX-OUTBOUND/_workitems/edit/443/?view=edit"],
-      [446, "Nota em processo", "New", "", "https://dev.azure.com/4TAX-OUTBOUND/4TAX-OUTBOUND/_workitems/edit/446/?view=edit"],
-      [449, "NFSe Substituição", "New", "", "https://dev.azure.com/4TAX-OUTBOUND/4TAX-OUTBOUND/_workitems/edit/449/?view=edit"],
-      [451, "Monitor de Configuração de filiais - Pós REFRESH QAS SAP", "New", "", "https://dev.azure.com/4TAX-OUTBOUND/4TAX-OUTBOUND/_workitems/edit/451/?view=edit"],
-      [454, "Reprocessamento automático dos documentos", "In Progress", "", "https://dev.azure.com/4TAX-OUTBOUND/4TAX-OUTBOUND/_workitems/edit/454/?view=edit"],
-      [456, "ABAP Criar um programa que executa a função em brackground - Documentos engrenagem", "In Progress", "", "https://dev.azure.com/4TAX-OUTBOUND/4TAX-OUTBOUND/_workitems/edit/456/?view=edit"],
-      [913, "Regras de layouts NFSe", "New", "", "https://dev.azure.com/4TAX-OUTBOUND/4TAX-OUTBOUND/_workitems/edit/913/?view=edit"]
+      ["ID", "Título", "Status", "Progresso", "Link", "Cards Encerrados", "Cards Total"],
+      [18, "NFSe Locação", "New", 100, "https://dev.azure.com/4TAX-OUTBOUND/4TAX-OUTBOUND/_workitems/edit/18/?view=edit", 1, 1],
+      [19, "Análise Notas Técnicas", "New", 100, "https://dev.azure.com/4TAX-OUTBOUND/4TAX-OUTBOUND/_workitems/edit/19/?view=edit", 1, 1],
+      [23, "Análise Notas Técnicas", "New", 88, "https://dev.azure.com/4TAX-OUTBOUND/4TAX-OUTBOUND/_workitems/edit/23/?view=edit", 7, 8],
+      [132, "EPEC", "In Progress", 100, "https://dev.azure.com/4TAX-OUTBOUND/4TAX-OUTBOUND/_workitems/edit/132/?view=edit", 1, 1],
+      [134, "Novas Funcionalidades", "New", 0, "https://dev.azure.com/4TAX-OUTBOUND/4TAX-OUTBOUND/_workitems/edit/134/?view=edit", 0, 1],
+      [138, "Implementar o produto no SAP Public", "New", "", "https://dev.azure.com/4TAX-OUTBOUND/4TAX-OUTBOUND/_workitems/edit/138/?view=edit", 0, 0],
+      [416, "Implementação da emissão da NF-e ABI (Modelo 77)", "New", 100, "https://dev.azure.com/4TAX-OUTBOUND/4TAX-OUTBOUND/_workitems/edit/416/?view=edit", 1, 1],
+      [443, "Envio de e-mail SOST", "New", 100, "https://dev.azure.com/4TAX-OUTBOUND/4TAX-OUTBOUND/_workitems/edit/443/?view=edit", 1, 1],
+      [446, "Nota em processo", "New", 100, "https://dev.azure.com/4TAX-OUTBOUND/4TAX-OUTBOUND/_workitems/edit/446/?view=edit", 1, 1],
+      [449, "NFSe Substituição", "New", "", "https://dev.azure.com/4TAX-OUTBOUND/4TAX-OUTBOUND/_workitems/edit/449/?view=edit", 0, 0],
+      [451, "Monitor de Configuração de filiais - Pós REFRESH QAS SAP", "New", 100, "https://dev.azure.com/4TAX-OUTBOUND/4TAX-OUTBOUND/_workitems/edit/451/?view=edit", 1, 1],
+      [454, "Reprocessamento automático dos documentos", "In Progress", 100, "https://dev.azure.com/4TAX-OUTBOUND/4TAX-OUTBOUND/_workitems/edit/454/?view=edit", 1, 1],
+      [456, "ABAP Criar um programa que executa a função em brackground - Documentos engrenagem", "In Progress", 0, "https://dev.azure.com/4TAX-OUTBOUND/4TAX-OUTBOUND/_workitems/edit/456/?view=edit", 0, 1],
+      [913, "Regras de layouts NFSe", "New", 50, "https://dev.azure.com/4TAX-OUTBOUND/4TAX-OUTBOUND/_workitems/edit/913/?view=edit", 1, 2]
     ],
     "Itens": [
       ["ID", "Título", "Tipo", "Estado", "Responsável", "Equipe", "Sprint", "ID Pai", "Estimativa Original (h)", "Trabalho Concluído (h)", "Trabalho Restante (h)", "Atividade", "Data Criação", "Data Início", "Data Conclusão", "Data Entrada na Sprint", "Última Atualização", "Link", "Acordo da Sprint", "Data Mudança de Estado", "Prioridade", "Sprints Anteriores", "Motivo do Carry-over"],
