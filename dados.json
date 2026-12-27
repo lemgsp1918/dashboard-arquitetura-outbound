@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-27T10:22:13-03:00",
+  "atualizado_em": "2026-12-27T10:46:52-03:00",
   "origem": "Azure DevOps (4TAX-OUTBOUND, Arquitetura)",
   "nao_atualizados": [],
   "features_descartadas": [],
@@ -160,6 +160,8 @@
     "Capacidade": [
       ["Pessoa", "Dedicação (%)", "Dias de Ausência"],
       ["Alécio Silva", 33.33, 0],
+      ["Leandro Gonçalves", 0, 0],
+      ["Milena Ciribele", 0, 0],
       ["Rodrigo Zaneti", 33.33, 0]
     ],
     "Alertas_Status": [
