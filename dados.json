@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-28T13:41:22-03:00",
+  "atualizado_em": "2026-12-28T14:35:05-03:00",
   "origem": "Azure DevOps (4TAX-OUTBOUND, Arquitetura)",
   "nao_atualizados": [],
   "features_descartadas": [],
@@ -60,7 +60,7 @@
       ["Impedimentos Fora da Sprint", 4],
       ["Bugs", 0],
       ["Em Refinamento", 17],
-      ["Aguardando Homologação", 8],
+      ["Aguardando Homologação", 12],
       ["Aguardando Deploy PRD", 0]
     ],
     "Indicadores de Produto": [
