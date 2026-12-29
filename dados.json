@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-28T14:35:05-03:00",
+  "atualizado_em": "2026-12-29T08:35:05-03:00",
   "origem": "Azure DevOps (4TAX-OUTBOUND, Arquitetura)",
   "nao_atualizados": [],
   "features_descartadas": [],
@@ -14,7 +14,7 @@
       ["Link Azure DevOps", "https://dev.azure.com/4TAX-OUTBOUND/4TAX-OUTBOUND/_sprints/taskboard/Arquitetura%20-%20Outbound%20Cloud%20Product/4TAX-OUTBOUND/Arquitetura/Arq%20VOUT%2026.12.2", ""],
       ["Data Início", "2026-12-16", ""],
       ["Data Fim", "2026-12-31", ""],
-      ["Dia Atual", 7, ""],
+      ["Dia Atual", 8, ""],
       ["Total de Dias", 9, ""],
       ["Impedimentos (qtd.)", 0, ""],
       ["A Fazer (qtd.)", 10, ""],
@@ -22,7 +22,7 @@
       ["Concluído (qtd.)", 0, ""],
       ["Horas Trabalhadas", 0, ""],
       ["Horas Planejadas", 16, ""],
-      ["% Tempo Decorrido", "77,8%", ""],
+      ["% Tempo Decorrido", "88,9%", ""],
       ["Total de Itens", 12, ""],
       ["% A Fazer", "83,3%", ""],
       ["% Em Andamento", "16,7%", ""],
@@ -41,7 +41,7 @@
       ["D5", 8.0, 26, 18],
       ["D6", 6.0, 26, 20],
       ["D7", 4.0, 26, 22],
-      ["D8", 2.0, "", ""],
+      ["D8", 2.0, 26, 24],
       ["D9", 0.0, "", ""]
     ],
     "Velocity": [
@@ -123,7 +123,8 @@
       ["2026-12-21", "Arq VOUT 26.12.2", 16, 0, 16, 6, 0],
       ["2026-12-22", "Arq VOUT 26.12.2", 26, 0, 26, 6, 1],
       ["2026-12-23", "Arq VOUT 26.12.2", 26, 0, 26, 6, 1],
-      ["2026-12-28", "Arq VOUT 26.12.2", 26, 0, 26, 6, 1]
+      ["2026-12-28", "Arq VOUT 26.12.2", 26, 0, 26, 6, 1],
+      ["2026-12-29", "Arq VOUT 26.12.2", 26, 0, 26, 6, 1]
     ],
     "Config": [
       ["Parâmetro", "Valor", "Observação"],
