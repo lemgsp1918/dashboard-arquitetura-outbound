@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-30T16:35:05-03:00",
+  "atualizado_em": "2026-12-30T17:03:49-03:00",
   "origem": "Azure DevOps (4TAX-OUTBOUND, Arquitetura)",
   "nao_atualizados": [],
   "features_descartadas": [],
@@ -150,6 +150,9 @@
     ],
     "Alertas_Status": [
       ["Chave", "Status", "Observação", "Responsável", "Data"]
+    ],
+    "Fluxo": [
+      ["ID", "Última Movimentação", "Tipo da Movimentação", "Impedido Desde", "Impedimento Retirado Em", "Motivo", "Comentário no Impedimento", "Cita Pessoa", "Cita Data", "Triagem LT Em", "Escalado Head Em", "Revisor", "Leitura"]
     ]
   }
 }
